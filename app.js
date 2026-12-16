@@ -232,7 +232,20 @@ async function init() {
   });
 }
 
-init().catch(err => {
+  const copyEmailBtn = document.getElementById('copy-email-btn');
+  if (copyEmailBtn) {
+    copyEmailBtn.addEventListener('click', async () => {
+      const email = copyEmailBtn.dataset.email || 'arjayquimada@gmail.com';
+      try {
+        await navigator.clipboard.writeText(email);
+        showToast('Email copied: arjayquimada@gmail.com ✓');
+      } catch {
+        showToast(email);
+      }
+    });
+  }
+
+  init().catch(err => {
   console.error(err);
   document.getElementById('results-count').textContent = 'Failed to load tools list.';
 });

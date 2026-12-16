@@ -531,6 +531,66 @@ html, body {
   font-family: 'JetBrains Mono', monospace;
 }
 
+/* Hire Me Card */
+.hire-card {
+  margin-top: 28px;
+  background: linear-gradient(135deg, rgba(245, 166, 35, 0.14), rgba(22, 23, 27, 0.96) 62%);
+  border: 1.5px solid var(--border-gold);
+  border-radius: 24px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.48);
+}
+
+.hire-left .kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+}
+
+.hire-left h2 {
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 6px 0 8px;
+}
+
+.hire-left p {
+  color: #CBD5E1;
+  font-size: 14.5px;
+  max-width: 500px;
+}
+
+.gold-text {
+  color: var(--gold-soft);
+}
+
+.hire-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .hire-card {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+  .hire-actions {
+    flex-direction: row;
+  }
+  .hire-actions > * {
+    flex: 1;
+    justify-content: center;
+  }
+}
+
 /* Support / Buy Me a Coffee Footer */
 .support-card {
   margin-top: 28px;
