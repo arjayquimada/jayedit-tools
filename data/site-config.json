@@ -1,0 +1,16 @@
+{
+  "brand": "JAYEDIT",
+  "hubUrl": "https://arjayquimada.github.io/jayedit-tools/",
+  "support": {
+    "label": "Buy Me a Coffee",
+    "url": "https://paypal.me/YOUR_PAYPAL_HERE",
+    "note": "Replace with your Ko-fi (ko-fi.com/jayedit) or PayPal.me link anytime"
+  },
+  "socials": [
+    { "id": "youtube", "label": "YouTube", "url": "https://www.youtube.com/@Jayedit0423" },
+    { "id": "facebook", "label": "Facebook", "url": "https://www.facebook.com/jayedit0423" },
+    { "id": "instagram", "label": "Instagram", "url": "https://www.instagram.com/jayedit0423/" },
+    { "id": "tiktok", "label": "TikTok", "url": "https://www.tiktok.com/@jayedit0423" },
+    { "id": "x", "label": "X", "url": "https://x.com/jayedit0423" }
+  ]
+}

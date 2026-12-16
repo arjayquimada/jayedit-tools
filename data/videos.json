@@ -1,0 +1,107 @@
+[
+  {
+    "id": "5-free-open-source-ai-tools-2026",
+    "title": "5 Free Open-Source AI Tools Replacing Paid Subscriptions in 2026",
+    "date": "2026-12-16",
+    "format": "SHORT",
+    "categories": ["Local AI", "Productivity", "Video & Image"],
+    "note": "Every free open-source tool featured in this video — zero monthly subscriptions.",
+    "tools": [
+      {
+        "number": 1,
+        "name": "SurfSense",
+        "cost": "$0 OPEN SOURCE",
+        "replaces": "NotebookLM / Perplexity Pro ($20/mo)",
+        "category": "Productivity",
+        "description": "Self-hosted AI research assistant & personal knowledge base connected to your files, Slack, and Notion.",
+        "url": "https://github.com/MODSetter/SurfSense",
+        "command": "git clone https://github.com/MODSetter/SurfSense.git"
+      },
+      {
+        "number": 2,
+        "name": "ComfyUI",
+        "cost": "$0 OPEN SOURCE",
+        "replaces": "Midjourney / Runway ($30/mo)",
+        "category": "Video & Image",
+        "description": "Node-based local AI image and video generation studio with full control and zero credit limits.",
+        "url": "https://github.com/comfyanonymous/ComfyUI"
+      },
+      {
+        "number": 3,
+        "name": "Ollama",
+        "cost": "$0 OPEN SOURCE",
+        "replaces": "ChatGPT Plus ($20/mo)",
+        "category": "Local AI",
+        "description": "Run powerful open-source LLMs completely offline on Windows, Mac, or Linux with one command.",
+        "url": "https://ollama.com",
+        "command": "ollama run llama3.2"
+      },
+      {
+        "number": 4,
+        "name": "Open WebUI",
+        "cost": "$0 OPEN SOURCE",
+        "replaces": "Cloud AI Chat UI ($20/mo)",
+        "category": "Local AI",
+        "description": "Sleek ChatGPT-style browser interface for your local Ollama models with RAG, web search, and voice.",
+        "url": "https://github.com/open-webui/open-webui"
+      },
+      {
+        "number": 5,
+        "name": "n8n (Self-Hosted)",
+        "cost": "$0 OPEN SOURCE",
+        "replaces": "Zapier / Make ($29+/mo)",
+        "category": "Automation",
+        "description": "Visual AI workflow automation connecting 400+ apps locally with zero per-task cloud fees.",
+        "url": "https://github.com/n8n-io/n8n",
+        "command": "npx n8n"
+      }
+    ]
+  },
+  {
+    "id": "orca-fleet-parallel-ai-coding-agents",
+    "title": "Run an Entire Fleet of AI Coding Agents in Parallel ($0 Extra Subscriptions)",
+    "date": "2026-12-15",
+    "format": "SHORT",
+    "categories": ["Coding", "Automation"],
+    "note": "Control multiple coding agents in parallel from desktop, Slack, or mobile.",
+    "tools": [
+      {
+        "number": 1,
+        "name": "Orca",
+        "cost": "$0 MIT OPEN SOURCE",
+        "replaces": "Multi-Agent Orchestrators",
+        "category": "Coding",
+        "description": "Open-source command center to run Claude Code, Codex, and Antigravity agents in parallel.",
+        "url": "https://github.com/orca-ai"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-nemotron-3-ultra-free-local-coding",
+    "title": "Stop Paying $200/mo for AI Coding — Free Local Open-Source Stack",
+    "date": "2026-12-14",
+    "format": "SHORT",
+    "categories": ["Coding", "Local AI"],
+    "note": "Free open-source coding model + terminal agent workflow.",
+    "tools": [
+      {
+        "number": 1,
+        "name": "OpenCode",
+        "cost": "$0 OPEN SOURCE",
+        "replaces": "Paid Cloud Coding Agents ($20–$200/mo)",
+        "category": "Coding",
+        "description": "Fast open-source terminal AI coding agent that plugs into local or free API models.",
+        "url": "https://opencode.ai"
+      },
+      {
+        "number": 2,
+        "name": "NVIDIA Nemotron",
+        "cost": "$0 OPEN WEIGHTS",
+        "replaces": "Proprietary Coding Models",
+        "category": "Local AI",
+        "description": "High-speed open-weight reasoning and coding model family from NVIDIA.",
+        "url": "https://huggingface.co/nvidia"
+      }
+    ]
+  }
+]

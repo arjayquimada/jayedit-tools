@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAYEDIT — Free $0 AI Tools Hub</title>
+  <meta name="description" content="Find every free $0 open-source AI tool featured in JAYEDIT Shorts and YouTube videos. Search by video title, tool name, or paid app replaced." />
+  <meta property="og:title" content="JAYEDIT — Free $0 AI Tools Hub" />
+  <meta property="og:description" content="All free AI tools & local workflows from JAYEDIT videos — sorted by video title with instant search." />
+  <meta property="og:image" content="assets/jayedit-avatar.png" />
+  <link rel="icon" type="image/png" href="assets/jayedit-avatar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <main class="container">
+    <!-- Hero / Profile Header -->
+    <header class="hero-card">
+      <div class="hero-top">
+        <div class="avatar-wrap">
+          <img src="assets/jayedit-avatar.png" alt="JAYEDIT" class="avatar" />
+          <span class="verified-dot" title="Official JAYEDIT Hub">★</span>
+        </div>
+        <div class="hero-info">
+          <div class="brand-row">
+            <h1 class="brand-name">JAYEDIT</h1>
+            <span class="hub-pill">$0 FREE TOOLS HUB</span>
+          </div>
+          <p class="tagline">Every free AI tool &amp; local workflow from my Shorts and YouTube videos — sorted by video title, zero paywalls.</p>
+        </div>
+      </div>
+
+      <!-- Social Links + Buy Me a Coffee -->
+      <div class="links-row" id="social-links" aria-label="JAYEDIT Social Links"></div>
+    </header>
+
+    <!-- Sticky Search & Category Filter -->
+    <section class="controls-sticky" aria-label="Search and filter tools">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Search video title, tool name, or paid app (e.g. CapCut, Perplexity)..."
+          autocomplete="off"
+        />
+        <button id="clear-search" class="clear-btn" type="button" hidden aria-label="Clear search">&times;</button>
+      </div>
+      <div class="filter-pills" id="category-pills" role="tablist" aria-label="Categories"></div>
+    </section>
+
+    <!-- Stats / Helper Bar -->
+    <div class="meta-bar">
+      <span id="results-count" class="mono">Loading tools...</span>
+      <span class="hint-text">Newest video is always on top ↓</span>
+    </div>
+
+    <!-- Video-Grouped Tools List -->
+    <section id="videos-list" class="videos-list" aria-live="polite"></section>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="empty-state" hidden>
+      <p class="empty-title">No matching video or tool found</p>
+      <p class="empty-sub">Try searching a shorter keyword like <code>local</code>, <code>coding</code>, or click <strong>All</strong>.</p>
+      <button id="reset-filters" class="btn-gold" type="button">Reset Search</button>
+    </div>
+
+    <!-- Support / Buy Me a Coffee Footer Card -->
+    <footer class="support-card" id="support-footer">
+      <div class="support-copy">
+        <span class="kicker mono">KEEP IT 100% FREE</span>
+        <h2>Saved you from a monthly subscription?</h2>
+        <p>Every tool list here is free forever. If my videos saved you time or money, you can buy me a coffee to support more $0 local AI workflows.</p>
+      </div>
+      <div class="support-actions">
+        <a id="coffee-footer-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-coffee">
+          <span class="coffee-icon" aria-hidden="true">☕</span>
+          <span>Buy Me a Coffee</span>
+        </a>
+        <a href="https://www.youtube.com/@Jayedit0423" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+          Subscribe on YouTube ↗
+        </a>
+      </div>
+      <p class="copyright mono">© <span id="year"></span> JAYEDIT · Built for Creators &amp; Builders</p>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden>Copied to clipboard ✓</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
