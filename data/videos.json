@@ -1,5 +1,48 @@
 [
   {
+    "id": "3-free-voice-audio-ai-tools-2026",
+    "title": "3 Free Voice & Audio AI Tools Replacing $30/mo Studio Subscriptions",
+    "date": "2026-12-16",
+    "format": "SHORT",
+    "categories": [
+      "Voice AI",
+      "TTS",
+      "Transcription",
+      "Open Source"
+    ],
+    "note": "Hybrid Trust Mode Short — Tool #1 (Handy) named openly; Tools #2 and #3 unlocked via Comment \"TOOLS\".",
+    "tools": [
+      {
+        "number": 1,
+        "name": "Handy",
+        "cost": "$0 (Open Source / Offline)",
+        "replaces": "$15–$30/mo Cloud Dictation",
+        "category": "Voice Dictation",
+        "description": "100% offline, cross-platform system-wide speech-to-text app. Press a keyboard shortcut, speak, and release to type into any app.",
+        "url": "https://github.com/cjpais/handy"
+      },
+      {
+        "number": 2,
+        "name": "BytePlus Seed TTS 3.0",
+        "cost": "Free Tier / Studio Alternative",
+        "replaces": "$30/mo Studio TTS Subscriptions",
+        "category": "Expressive TTS",
+        "description": "Expressive text-to-speech engine supporting 82 emotion, delivery, and vocal control tags across 100+ languages with cross-lingual voice cloning.",
+        "url": "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3"
+      },
+      {
+        "number": 3,
+        "name": "Cohere Transcribe 2",
+        "cost": "$0 (Apache 2.0 Open-Weight)",
+        "replaces": "Per-Minute Cloud Transcription APIs",
+        "category": "Speech-to-Text (ASR)",
+        "description": "2B-parameter Apache 2.0 open-weight speech recognition model supporting 14 languages with 10ms/80ms word-level timestamps via Hugging Face Transformers or vLLM.",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "command": "pip install \"transformers>=5.27.0\""
+      }
+    ]
+  },
+  {
     "id": "5-free-open-source-ai-tools-2026",
     "title": "5 Open-Source AI Tools That Replace Your Monthly Subscriptions ($0)",
     "date": "2026-12-16",
