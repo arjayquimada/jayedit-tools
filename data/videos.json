@@ -1,59 +1,65 @@
 [
   {
     "id": "5-free-open-source-ai-tools-2026",
-    "title": "5 Free Open-Source AI Tools Replacing Paid Subscriptions in 2026",
+    "title": "5 Open-Source AI Tools That Replace Your Monthly Subscriptions ($0)",
     "date": "2026-12-16",
     "format": "SHORT",
-    "categories": ["Local AI", "Productivity", "Video & Image"],
-    "note": "Every free open-source tool featured in this video — zero monthly subscriptions.",
+    "categories": [
+      "LLMs",
+      "Image & Video",
+      "Voice",
+      "Writing",
+      "Research"
+    ],
+    "note": "Hybrid Trust Mode Short: Tool #1 (SurfSense) named openly; Tools #2–#5 unlocked here with direct free GitHub links.",
     "tools": [
       {
         "number": 1,
         "name": "SurfSense",
-        "cost": "$0 OPEN SOURCE",
-        "replaces": "NotebookLM / Perplexity Pro ($20/mo)",
-        "category": "Productivity",
-        "description": "Self-hosted AI research assistant & personal knowledge base connected to your files, Slack, and Notion.",
+        "cost": "$0 (Apache-2.0)",
+        "replaces": "NotebookLM",
+        "category": "Research",
+        "description": "Air-gapped, self-hosted AI research assistant for PDFs, docs, and web clips that connects straight to local Ollama models.",
         "url": "https://github.com/MODSetter/SurfSense",
-        "command": "git clone https://github.com/MODSetter/SurfSense.git"
+        "command": "git clone https://github.com/MODSetter/SurfSense.git && cd SurfSense"
       },
       {
         "number": 2,
-        "name": "ComfyUI",
-        "cost": "$0 OPEN SOURCE",
-        "replaces": "Midjourney / Runway ($30/mo)",
-        "category": "Video & Image",
-        "description": "Node-based local AI image and video generation studio with full control and zero credit limits.",
-        "url": "https://github.com/comfyanonymous/ComfyUI"
+        "name": "llama.cpp",
+        "cost": "$0 (MIT)",
+        "replaces": "Paid LLM APIs",
+        "category": "LLMs",
+        "description": "High-speed C/C++ local LLM inference engine supporting quantized GGUF models across CPU, NVIDIA, Apple Silicon, and AMD GPUs.",
+        "url": "https://github.com/ggml-org/llama.cpp",
+        "command": "llama-server -m qwen-open.gguf --port 8080"
       },
       {
         "number": 3,
-        "name": "Ollama",
-        "cost": "$0 OPEN SOURCE",
-        "replaces": "ChatGPT Plus ($20/mo)",
-        "category": "Local AI",
-        "description": "Run powerful open-source LLMs completely offline on Windows, Mac, or Linux with one command.",
-        "url": "https://ollama.com",
-        "command": "ollama run llama3.2"
+        "name": "ComfyUI",
+        "cost": "$0 (GPL-3.0)",
+        "replaces": "Midjourney / Firefly",
+        "category": "Image & Video",
+        "description": "Modular node-graph studio for local AI image and video generation with ControlNet, LoRA, and repeatable workflows.",
+        "url": "https://github.com/Comfy-Org/ComfyUI",
+        "command": "git clone https://github.com/Comfy-Org/ComfyUI.git && python main.py"
       },
       {
         "number": 4,
-        "name": "Open WebUI",
-        "cost": "$0 OPEN SOURCE",
-        "replaces": "Cloud AI Chat UI ($20/mo)",
-        "category": "Local AI",
-        "description": "Sleek ChatGPT-style browser interface for your local Ollama models with RAG, web search, and voice.",
-        "url": "https://github.com/open-webui/open-webui"
+        "name": "Handy",
+        "cost": "$0 (Open-Source)",
+        "replaces": "Paid Voice Dictation Apps",
+        "category": "Voice",
+        "description": "Fast, private, offline system-wide speech-to-text app — press a shortcut, speak, and paste into any text field.",
+        "url": "https://github.com/cjpais/handy"
       },
       {
         "number": 5,
-        "name": "n8n (Self-Hosted)",
-        "cost": "$0 OPEN SOURCE",
-        "replaces": "Zapier / Make ($29+/mo)",
-        "category": "Automation",
-        "description": "Visual AI workflow automation connecting 400+ apps locally with zero per-task cloud fees.",
-        "url": "https://github.com/n8n-io/n8n",
-        "command": "npx n8n"
+        "name": "LanguageTool",
+        "cost": "$0 (LGPL-2.1 Core)",
+        "replaces": "Grammarly Pro",
+        "category": "Writing",
+        "description": "Open-source grammar, spelling, and style checker supporting 25+ languages with self-hostable server options.",
+        "url": "https://github.com/languagetool-org/languagetool"
       }
     ]
   },
