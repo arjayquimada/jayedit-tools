@@ -1,5 +1,30 @@
 [
   {
+    "id": "ricks-clips-skillmd-3d-studio-2026",
+    "title": "AI Built This Entire 3D Animation From ONE Free SKILL.md File ($0 Local)",
+    "date": "2026-12-18",
+    "format": "SHORT",
+    "categories": [
+      "SKILL.md",
+      "3D Animation",
+      "Claude Code",
+      "Codex",
+      "Open Source"
+    ],
+    "note": "Comment \"SKILL\" — Free 1-file SKILL.md + 3-Step Non-Coder Setup Guide for Claude Code, Codex, and Antigravity.",
+    "tools": [
+      {
+        "number": 1,
+        "name": "Ricks Clips 2.5D/3D Studio SKILL.md + Setup Guide (.zip)",
+        "cost": "$0 (Free Viewer Pack)",
+        "replaces": "$100/mo AI Video + Voice Subscriptions",
+        "category": "SKILL.md",
+        "description": "Drop one SKILL.md file into Claude Code, Codex, or Antigravity to auto-install Remotion, Three.js, Blender Cycles hero inserts, faster-whisper, and offline Kokoro-82M voice for 9:16 Shorts and 16:9 Long-Form.",
+        "url": "https://arjayquimada.github.io/jayedit-tools/ricks-clips-skillmd-free-pack.zip"
+      }
+    ]
+  },
+  {
     "id": "3-free-voice-audio-ai-tools-2026",
     "title": "3 Free Voice & Audio AI Tools Replacing $30/mo Studio Subscriptions",
     "date": "2026-12-16",
