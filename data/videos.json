@@ -1,5 +1,29 @@
 [
   {
+    "id": "f5-tts-free-voice-cloner-2026",
+    "title": "Clone ANY Voice For  Offline (Replaces ElevenLabs)",
+    "date": "2026-12-18",
+    "format": "Short",
+    "categories": [
+      "ai-tools",
+      "voice",
+      "open-source"
+    ],
+    "note": "Free open-source local F5-TTS voice cloner on GitHub (8-12s voice sample, 100% offline,  forever).",
+    "tools": [
+      {
+        "number": "01",
+        "name": "F5-TTS (SWivid)",
+        "cost": "Free ( Open Source)",
+        "replaces": "ElevenLabs (/mo)",
+        "category": "Voice Cloning",
+        "description": "Clone your exact voice tone and speed locally from an 8-12s WAV clip with zero subscriptions, zero API keys, and offline PC inference.",
+        "url": "https://github.com/SWivid/F5-TTS",
+        "command": "pip install f5-tts"
+      }
+    ]
+  },
+  {
     "id": "ricks-clips-skillmd-3d-studio-2026",
     "title": "AI Built This Entire 3D Animation From ONE Free SKILL.md File ($0 Local)",
     "date": "2026-12-18",
@@ -11,7 +35,7 @@
       "Codex",
       "Open Source"
     ],
-    "note": "Comment \"SKILL\" — Free 1-file SKILL.md + 3-Step Non-Coder Setup Guide for Claude Code, Codex, and Antigravity.",
+    "note": "Comment \"SKILL\" \u2014 Free 1-file SKILL.md + 3-Step Non-Coder Setup Guide for Claude Code, Codex, and Antigravity.",
     "tools": [
       {
         "number": 1,
@@ -35,13 +59,13 @@
       "Transcription",
       "Open Source"
     ],
-    "note": "Hybrid Trust Mode Short — Tool #1 (Handy) named openly; Tools #2 and #3 unlocked via Comment \"TOOLS\".",
+    "note": "Hybrid Trust Mode Short \u2014 Tool #1 (Handy) named openly; Tools #2 and #3 unlocked via Comment \"TOOLS\".",
     "tools": [
       {
         "number": 1,
         "name": "Handy",
         "cost": "$0 (Open Source / Offline)",
-        "replaces": "$15–$30/mo Cloud Dictation",
+        "replaces": "$15\u2013$30/mo Cloud Dictation",
         "category": "Voice Dictation",
         "description": "100% offline, cross-platform system-wide speech-to-text app. Press a keyboard shortcut, speak, and release to type into any app.",
         "url": "https://github.com/cjpais/handy"
@@ -79,7 +103,7 @@
       "Writing",
       "Research"
     ],
-    "note": "Hybrid Trust Mode Short: Tool #1 (SurfSense) named openly; Tools #2–#5 unlocked here with direct free GitHub links.",
+    "note": "Hybrid Trust Mode Short: Tool #1 (SurfSense) named openly; Tools #2\u2013#5 unlocked here with direct free GitHub links.",
     "tools": [
       {
         "number": 1,
@@ -117,7 +141,7 @@
         "cost": "$0 (Open-Source)",
         "replaces": "Paid Voice Dictation Apps",
         "category": "Voice",
-        "description": "Fast, private, offline system-wide speech-to-text app — press a shortcut, speak, and paste into any text field.",
+        "description": "Fast, private, offline system-wide speech-to-text app \u2014 press a shortcut, speak, and paste into any text field.",
         "url": "https://github.com/cjpais/handy"
       },
       {
@@ -136,7 +160,10 @@
     "title": "Run an Entire Fleet of AI Coding Agents in Parallel ($0 Extra Subscriptions)",
     "date": "2026-12-15",
     "format": "SHORT",
-    "categories": ["Coding", "Automation"],
+    "categories": [
+      "Coding",
+      "Automation"
+    ],
     "note": "Control multiple coding agents in parallel from desktop, Slack, or mobile.",
     "tools": [
       {
@@ -152,17 +179,20 @@
   },
   {
     "id": "nvidia-nemotron-3-ultra-free-local-coding",
-    "title": "Stop Paying $200/mo for AI Coding — Free Local Open-Source Stack",
+    "title": "Stop Paying $200/mo for AI Coding \u2014 Free Local Open-Source Stack",
     "date": "2026-12-14",
     "format": "SHORT",
-    "categories": ["Coding", "Local AI"],
+    "categories": [
+      "Coding",
+      "Local AI"
+    ],
     "note": "Free open-source coding model + terminal agent workflow.",
     "tools": [
       {
         "number": 1,
         "name": "OpenCode",
         "cost": "$0 OPEN SOURCE",
-        "replaces": "Paid Cloud Coding Agents ($20–$200/mo)",
+        "replaces": "Paid Cloud Coding Agents ($20\u2013$200/mo)",
         "category": "Coding",
         "description": "Fast open-source terminal AI coding agent that plugs into local or free API models.",
         "url": "https://opencode.ai"
