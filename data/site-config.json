@@ -9,7 +9,6 @@
     { "id": "youtube", "label": "YouTube", "url": "https://www.youtube.com/@Jayedit0423" },
     { "id": "facebook", "label": "Facebook", "url": "https://www.facebook.com/jayedit0423" },
     { "id": "instagram", "label": "Instagram", "url": "https://www.instagram.com/jayedit0423/" },
-    { "id": "tiktok", "label": "TikTok", "url": "https://www.tiktok.com/@jayedit0423" },
-    { "id": "x", "label": "X", "url": "https://x.com/jayedit0423" }
+    { "id": "tiktok", "label": "TikTok", "url": "https://www.tiktok.com/@jayedit0423" }
   ]
 }

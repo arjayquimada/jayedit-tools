@@ -1,5 +1,29 @@
 [
   {
+    "id": "six-cartoon-prompts-2026",
+    "title": "Stop Keyframing Cartoon Reels — Build Talking Avatar Reels With 6 Prompts ($0)",
+    "date": "2026-12-26",
+    "format": "SHORT",
+    "categories": [
+      "SKILL.md",
+      "Avatar Reels",
+      "AI Video",
+      "Open Source"
+    ],
+    "note": "Comment \"PROMPTS\" — Includes the clean Charcoal Gold PDF with all 6 copy-paste prompts, plain-text prompt pack, and a portable viewer SKILL.md for Claude Code, Codex, and Antigravity.",
+    "tools": [
+      {
+        "number": 1,
+        "name": "6 Cartoon Prompts Starter Kit + Viewer SKILL.md (.zip)",
+        "cost": "$0 (Free Viewer Pack)",
+        "replaces": "$30–$60/mo Video Editing & Avatar Apps",
+        "category": "SKILL.md",
+        "description": "Contains 00_START_HERE.pdf (all 6 copy-paste prompts), 01_COPY_PASTE_PROMPTS.txt, and 02_AVATAR_REELS_VIEWER_SKILL.md so you can build vertical 9:16 talking cartoon reels locally with Chrome + FFmpeg at $0 cost.",
+        "url": "https://arjayquimada.github.io/jayedit-tools/six-cartoon-prompts_BEGINNER_KIT.zip"
+      }
+    ]
+  },
+  {
     "id": "f5-tts-free-voice-cloner-2026",
     "title": "Clone ANY Voice For  Offline (Replaces ElevenLabs)",
     "date": "2026-12-18",
