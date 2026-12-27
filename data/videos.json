@@ -1,5 +1,65 @@
 [
   {
+    "id": "top-5-opensource-design-motion-2026",
+    "title": "5 Free Open-Source Design & Motion Tools Developers Are Sleeping On #Shorts",
+    "date": "2026-12-27",
+    "format": "SHORT",
+    "categories": [
+      "Open Source",
+      "UI/UX",
+      "3D",
+      "GitHub"
+    ],
+    "note": "Comment \"TOOLS\" — All 5 direct GitHub repo links (Morphicons, ThreeUI, CozyClay, Maple Mono, Departure Mono — 100% open source, $0 forever).",
+    "tools": [
+      {
+        "number": 1,
+        "name": "Morphicons (guillermolg00/morphicons)",
+        "cost": "$0 (MIT Open Source)",
+        "replaces": "Paid Animated Icon Packs",
+        "category": "Icons / Motion",
+        "description": "Zero-dependency ~7 KB library that smoothly morphs any stroke icon into another with spring physics (3.3K+ ★).",
+        "url": "https://github.com/guillermolg00/morphicons"
+      },
+      {
+        "number": 2,
+        "name": "ThreeUI (MengTo/threeui)",
+        "cost": "$0 (MIT Open Source)",
+        "replaces": "Paid 3D UI Kits",
+        "category": "3D UI",
+        "description": "Interactive Three.js 3D UI components with full open-source code (7.9K+ ★).",
+        "url": "https://github.com/MengTo/threeui"
+      },
+      {
+        "number": 3,
+        "name": "CozyClay (HaD0Yun/CozyClay)",
+        "cost": "$0 (Open Source)",
+        "replaces": "Heavy 3D Blocking Apps",
+        "category": "Browser 3D",
+        "description": "Block 3D scenes, pose characters, and plan camera angles directly in your browser.",
+        "url": "https://github.com/HaD0Yun/CozyClay"
+      },
+      {
+        "number": 4,
+        "name": "Maple Mono (subframe7536/maple-mono)",
+        "cost": "$0 (OFL Open Source)",
+        "replaces": "Paid Coding Fonts",
+        "category": "Typography",
+        "description": "Crisp rounded monospace coding font with clean ligatures.",
+        "url": "https://github.com/subframe7536/maple-mono"
+      },
+      {
+        "number": 5,
+        "name": "Departure Mono (rektdeckard/departure-mono)",
+        "cost": "$0 (OFL Open Source)",
+        "replaces": "Paid Retro Tech Fonts",
+        "category": "Typography",
+        "description": "Sharp retro pixel-tech monospace font for terminals and developer UIs.",
+        "url": "https://github.com/rektdeckard/departure-mono"
+      }
+    ]
+  },
+  {
     "id": "sakuga-vfx-anime-ui-2026",
     "title": "This Free GitHub Library Turns Boring Website Buttons Into Anime #Shorts",
     "date": "2026-12-27",
