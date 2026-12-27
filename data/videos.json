@@ -10,7 +10,7 @@
       "GitHub",
       "AI Video"
     ],
-    "note": "Comment \"TOOLS\" — Includes the direct GitHub repo link (10.2K+ ★), web demo link, and our Beginner Setup Kit (.zip) for EffectCraft v0.27.",
+    "note": "Comment \"TOOLS\" — Direct GitHub repo link for EffectCraft v0.27 (10.2K+ ★, free open-source Rust After Effects alternative).",
     "tools": [
       {
         "number": 1,
@@ -20,15 +20,6 @@
         "category": "Motion Graphics",
         "description": "Free open-source motion graphics & compositing engine written in pure Rust with 308 built-in effects, v0.27 native 3D primitives & draggable lights, native .aep/.aepx import & export, and headless CLI + MCP support.",
         "url": "https://github.com/storytold/effectcraft"
-      },
-      {
-        "number": 2,
-        "name": "EffectCraft Beginner Setup Kit (.zip)",
-        "cost": "$0 (Free Viewer Pack)",
-        "replaces": "Hours of Setup & Docs",
-        "category": "Setup Guide",
-        "description": "Includes 00_START_HERE.pdf (Charcoal Gold beginner guide), copy-paste CLI/MCP commands, one-page cheat sheet, and verified links.",
-        "url": "https://arjayquimada.github.io/jayedit-tools/effectcraft-rust-ae_BEGINNER_KIT.zip"
       }
     ]
   },
