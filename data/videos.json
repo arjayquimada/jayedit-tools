@@ -1,5 +1,29 @@
 [
   {
+    "id": "openfilm-ai-video-studio-2026",
+    "title": "OpenFilm — Free Open-Source AI Video Agent & Local Live Studio #Shorts",
+    "date": "2026-12-27",
+    "format": "SHORT",
+    "categories": [
+      "AI Video",
+      "Open Source",
+      "GitHub",
+      "Motion Design"
+    ],
+    "note": "Comment \"TOOLS\" — Direct GitHub repo link for OpenFilm (11.4K+ stars, MIT open-source local AI video agent & browser Studio with DaVinci/Premiere/FCP export).",
+    "tools": [
+      {
+        "number": 1,
+        "name": "OpenFilm",
+        "cost": "$0 (MIT Open Source · 11.4K+ ★)",
+        "replaces": "$30/mo Cloud AI Video Editors",
+        "category": "AI Video Agent / Studio",
+        "description": "Local-first AI video agent & live browser Studio (HTML/CSS/WebGL -> MP4 + DaVinci Resolve, Premiere Pro & Final Cut Pro export).",
+        "url": "https://github.com/openfilm/openfilm"
+      }
+    ]
+  },
+  {
     "id": "no-claude-pro-5-free-motion-2026",
     "title": "No Claude Pro? 5 Free Ways to Create Motion Graphics With AI #Shorts",
     "date": "2026-12-27",
