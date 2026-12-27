@@ -1,5 +1,29 @@
 [
   {
+    "id": "sakuga-vfx-anime-ui-2026",
+    "title": "This Free GitHub Library Turns Boring Website Buttons Into Anime #Shorts",
+    "date": "2026-12-27",
+    "format": "SHORT",
+    "categories": [
+      "Open Source",
+      "UI/UX",
+      "GitHub",
+      "Web Dev"
+    ],
+    "note": "Comment \"TOOLS\" — Direct GitHub repo link for Sakuga VFX (1.7K+ ★, 31 zero-dependency anime Web Components, MIT).",
+    "tools": [
+      {
+        "number": 1,
+        "name": "Sakuga VFX (finktheartist/sakuga-vfx)",
+        "cost": "$0 (MIT Open Source)",
+        "replaces": "Heavy Paid UI Animation Libraries",
+        "category": "UI / Motion",
+        "description": "31 ordinary UI controls (toggles, sliders, copy buttons, AI prompt boxes, command palettes) that react like hand-drawn anime with spring physics, 2-frame B&W impact flashes, smoke bursts, and 38 brushed manga SFX — zero dependencies.",
+        "url": "https://github.com/finktheartist/sakuga-vfx"
+      }
+    ]
+  },
+  {
     "id": "effectcraft-rust-ae-2026",
     "title": "Stop Paying $275/Yr for After Effects — Meet EffectCraft (Free in Rust)",
     "date": "2026-12-26",
