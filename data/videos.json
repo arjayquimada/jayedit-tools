@@ -1,5 +1,29 @@
 [
   {
+    "id": "openscreen-free-recorder-2026",
+    "title": "This Free Open-Source App Replaces $29/Mo Screen Studio (Win, Mac & Linux) #Shorts",
+    "date": "2026-12-27",
+    "format": "SHORT",
+    "categories": [
+      "Open Source",
+      "Screen Recorder",
+      "GitHub",
+      "Creator Tools"
+    ],
+    "note": "Comment \"TOOLS\" — Direct GitHub repo link for OpenScreen (10K+ ★, free MIT open-source Screen Studio alternative on Windows, Mac, and Linux).",
+    "tools": [
+      {
+        "number": 1,
+        "name": "OpenScreen (getopenscreen/openscreen)",
+        "cost": "$0 (MIT Open Source)",
+        "replaces": "$29/mo Screen Studio (Mac-Only)",
+        "category": "Screen Recording",
+        "description": "Free GPU-accelerated screen recorder with smooth auto-zoom, cursor tracking, built-in trim/keyframe editor, and zero watermarks on Windows, macOS, and Linux.",
+        "url": "https://github.com/getopenscreen/openscreen"
+      }
+    ]
+  },
+  {
     "id": "top-5-opensource-design-motion-2026",
     "title": "5 Free Open-Source Design & Motion Tools Developers Are Sleeping On #Shorts",
     "date": "2026-12-27",
