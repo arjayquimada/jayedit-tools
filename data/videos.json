@@ -1,5 +1,65 @@
 [
   {
+    "id": "no-claude-pro-5-free-motion-2026",
+    "title": "No Claude Pro? 5 Free Ways to Create Motion Graphics With AI #Shorts",
+    "date": "2026-12-27",
+    "format": "SHORT",
+    "categories": [
+      "AI Tools",
+      "Motion Design",
+      "Open Source",
+      "Coding Agents"
+    ],
+    "note": "Comment \"TOOLS\" — All 5 direct free AI motion graphics links (Google Antigravity, HyperFrames, OpenCode, Cline, Freebuff).",
+    "tools": [
+      {
+        "number": 1,
+        "name": "Google Antigravity",
+        "cost": "$0 (Free Weekly Gemini Quota)",
+        "replaces": "$20/mo Claude Pro",
+        "category": "Agentic IDE",
+        "description": "Free agentic workspace with weekly Gemini quota built right in.",
+        "url": "https://antigravity.google"
+      },
+      {
+        "number": 2,
+        "name": "HyperFrames",
+        "cost": "$0 (Open Source)",
+        "replaces": "Paid Cloud Video Renderers",
+        "category": "HTML-to-MP4 Engine",
+        "description": "Free open-source HTML/CSS-to-MP4 local renderer with zero watermarks.",
+        "url": "https://heygen.com/hyperframes"
+      },
+      {
+        "number": 3,
+        "name": "OpenCode",
+        "cost": "$0 (Open Source)",
+        "replaces": "Paid Terminal Agents",
+        "category": "CLI Coding Agent",
+        "description": "Free open-source terminal coding agent that ships with free models included.",
+        "url": "https://opencode.ai"
+      },
+      {
+        "number": 4,
+        "name": "Cline",
+        "cost": "$0 (Open Source)",
+        "replaces": "Paid IDE Subscriptions",
+        "category": "VS Code Agent",
+        "description": "Free open-source IDE agent for VS Code supporting free open-weight models.",
+        "url": "https://cline.bot"
+      },
+      {
+        "number": 5,
+        "name": "Freebuff",
+        "cost": "$0 (Ad-Funded)",
+        "replaces": "Paid API Credits",
+        "category": "Open Coding Agent",
+        "description": "Free ad-funded coding agent running open models with zero API card required.",
+        "url": "https://freebuff.com"
+      }
+    ]
+  },
+  {
     "id": "top-5-motion-ui-websites-2026",
     "title": "5 Free Motion & UI Animation Websites Pro Designers Secretly Use #Shorts",
     "date": "2026-12-27",
