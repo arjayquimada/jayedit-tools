@@ -1,5 +1,65 @@
 [
   {
+    "id": "top-5-motion-ui-websites-2026",
+    "title": "5 Free Motion & UI Animation Websites Pro Designers Secretly Use #Shorts",
+    "date": "2026-12-27",
+    "format": "SHORT",
+    "categories": [
+      "UI/UX",
+      "Motion Design",
+      "Free Websites",
+      "Frontend"
+    ],
+    "note": "Comment \"TOOLS\" — All 5 direct free website links (Vanta Supply, Subframe Motion, Motion in Design, Reelfolio, 60fps.design).",
+    "tools": [
+      {
+        "number": 1,
+        "name": "Vanta Supply",
+        "cost": "$0 (Free Web Library)",
+        "replaces": "Paid Shader & BG Packs",
+        "category": "Shaders / Glassmorphism",
+        "description": "Animated WebGL shaders, glassmorphism effects, and chrome hero backgrounds.",
+        "url": "https://vanta.supply"
+      },
+      {
+        "number": 2,
+        "name": "Subframe Motion",
+        "cost": "$0 (300+ Free Animations)",
+        "replaces": "Manual Keyframe Coding",
+        "category": "React / Motion",
+        "description": "300+ free production-ready React and Motion UI interactions.",
+        "url": "https://www.subframe.com/motion"
+      },
+      {
+        "number": 3,
+        "name": "Motion in Design",
+        "cost": "$0 (Free Gallery)",
+        "replaces": "Endless Design Hunting",
+        "category": "Web Inspiration",
+        "description": "Curated interactive web sections to study hover states, scroll reveals, and transitions.",
+        "url": "https://motionin.design"
+      },
+      {
+        "number": 4,
+        "name": "Reelfolio",
+        "cost": "$0 (Free Web Tool)",
+        "replaces": "Complex After Effects Timelines",
+        "category": "Portfolio Showreels",
+        "description": "Turn plain screenshots and mockups into animated portfolio showreels in minutes.",
+        "url": "https://reelfolio.io"
+      },
+      {
+        "number": 5,
+        "name": "60fps.design",
+        "cost": "$0 (Free Library)",
+        "replaces": "Guessing Mobile Springs",
+        "category": "Mobile Micro-UI",
+        "description": "Study silky 60 FPS mobile app micro-interactions frame by frame.",
+        "url": "https://60fps.design"
+      }
+    ]
+  },
+  {
     "id": "openscreen-free-recorder-2026",
     "title": "This Free Open-Source App Replaces $29/Mo Screen Studio (Win, Mac & Linux) #Shorts",
     "date": "2026-12-27",
